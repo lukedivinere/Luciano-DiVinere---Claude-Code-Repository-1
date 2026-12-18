@@ -2,6 +2,9 @@
 
 This brief OVERRIDES SKILL.md wherever they differ. Read it before every run.
 
+## This creator
+- **Geotag: Los Angeles, always.** Don't ask again; build every set in LA.
+
 ## Pay rules (every video, or it may not be paid)
 1. **Geotag city:** the skit is set in the creator's geotag city: homes, streets and views match it.
 2. **Likeness:** the creator is the only real person. No celebrities, influencers, or anyone else's face, voice or name.
