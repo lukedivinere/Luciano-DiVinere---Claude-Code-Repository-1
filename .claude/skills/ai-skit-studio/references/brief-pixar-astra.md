@@ -3,7 +3,7 @@
 This brief OVERRIDES SKILL.md wherever they differ. Read it before every run.
 
 ## This creator
-- **Geotag: Los Angeles, always.** Don't ask again; build every set in LA.
+- **Geotag: Los Angeles or New York City.** Ask which one per skit (offer just these two); build every set in that city.
 
 ## Pay rules (every video, or it may not be paid)
 1. **Geotag city:** the skit is set in the creator's geotag city: homes, streets and views match it.
