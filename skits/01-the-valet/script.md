@@ -99,3 +99,8 @@ Spent on clips: 159. Balance: 528.68.
 - Pictures this round: 6 (about 12 credits). Cinematic rules: `.claude/skills/ai-skit-studio/references/cinematic-look.md`
 - Brent voice ref (made from shots 2 and 1, 3.8 s): media 4f3254a0-361f-41c6-a61a-b2e3922a889e
 - Revision 1 clips: 1 19e58d12-ff24-4231-bf6b-7cbf070830a4 | 12 c7ca20d8-db1c-4f63-a19d-9b26cda460f1 | 12b 1e0d47ad-6ee7-4b21-87e8-4ce7194b3e4a | 14 f88bc81b-9120-4484-a7b1-e270c482d439 | 16 3074628f-9c2f-4725-9b4d-54d663809d50
+- Revision 1 checked: every line transcribes correctly; 1 "Park it kid" at 2.3 | 12 at 1.7 and 3.5 | 14 "Luke?" at 2.4 | 16 at 0.8. 12b is silent (sound effects added in the edit). The flatbed truck pulls away with the car on its deck.
+- Revision 1 cost 78 credits (12 for pictures, 66 for clips). Balance: 450.68.
+
+## CURRENT CLIP LIST (story order)
+1 19e58d12-ff24-4231-bf6b-7cbf070830a4 | 2 e012f32f-fea8-45c6-84ea-92ac2126342c | 3 43cfd8a9-bda3-4acc-807f-914e0b0db44f | 4 70cae113-c948-4f45-a610-dd1e9ca12107 | 5 f0d3db64-6e00-480a-a911-6d729605bd03 | 6 2a808f8b-20b1-4f3e-b3b3-19ad033db5a8 | [filmed part] | card | 12 c7ca20d8-db1c-4f63-a19d-9b26cda460f1 | 12b 1e0d47ad-6ee7-4b21-87e8-4ce7194b3e4a | 13 7de2f2ca-87db-4a90-8a7c-eea5223c870c | 14 f88bc81b-9120-4484-a7b1-e270c482d439 | 15 6f6e7c31-e6b9-4930-9762-b461b646d619 | 16 3074628f-9c2f-4725-9b4d-54d663809d50 | 17 d3fffe68-5627-45f7-b0d3-466694fc8f98
