@@ -63,3 +63,22 @@
 - Marco: 5c42eba3-0685-4b9e-9337-913e146cfad1
 - Tow driver: 55e5366e-2fe5-4f7b-9927-eecf804b762a
 - Credits so far: 12 (2 style tests and 4 cast pictures)
+
+## Storyboard (approved start pictures; see storyboard.jpg)
+| Shot | Job id |
+|---|---|
+| 1 | b53d22a4-7a06-4cfb-b9e8-c8d9290ac8b2 |
+| 2 | 3c47d264-0b88-47a1-8503-9e78df43337e |
+| 3 | ae4b4fc3-6fcf-4109-8abf-d3c7e0f120a7 |
+| 4 | 2c9d38b7-c6cf-447b-929a-7776bb991ebb |
+| 5 | 713688bb-43f8-420d-be16-020f76fca375 |
+| 6 | 2ddc3f4a-3b0f-4561-b76b-4e57c1232b5a |
+| 12 | 4c2f4376-eabf-4a54-a7ce-5a358cdaa0e2 |
+| 13 | 6347c5fc-da88-4a13-8cb8-7b8f221fc36f (glow up car: original pearl white retro grand tourer) |
+| 14 | c8c9592c-fda3-4917-a100-afbfa9460bbe |
+| 15 | fffb333f-0e5c-437b-8afd-7b4e5ce6f352 |
+| 16 | 9837c6ed-9885-4a7a-9ac1-d59aecf2e04f |
+| 17 | 66a842d8-936f-4d83-93e2-5465e9409da8 |
+
+Credits so far: 56 in total (12 for the cast, 44 for the storyboard including fixes). Balance: 687.68.
+Test clip quote: 5 clips at 5 s (shots 1, 6, 12, 15, 17) x 15 credits, plus 7 clips at 4 s x 12 credits, comes to 159 credits.
