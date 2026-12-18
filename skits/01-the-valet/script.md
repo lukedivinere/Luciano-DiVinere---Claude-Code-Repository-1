@@ -89,3 +89,11 @@ Luke voice ref: e081ed15-4535-47b5-bddd-32e83dd49f64. Silent shots 4, 5, 6 and 1
 Round 1 result: shot 3 was blocked by the audio filter (not charged) and retried as 43cfd8a9-bda3-4acc-807f-914e0b0db44f, which passed. All 12 clips now pass the transcript check.
 Line timings (s): 1 "Park it, kid" at 3.7 (trim the start in the edit) | 2 at 1.2 | 3 "Bet" at 2.9 | 12 at 2.2 and 3.8 | 14 "Luke?" at 2.6 | 15 at 1.9 | 16 at 0.7 | 17 at 1.7.
 Spent on clips: 159. Balance: 528.68.
+
+## Revision 1 (creator notes): Brent wears the white blazer the whole time, a realistic tow, an added despair beat, a cinematic look
+- 12 (new): Brent in the white blazer chases a FLATBED tow truck with his car strapped on the deck: df3d8931-b698-48db-8abf-4ebe705ce79b
+- 12b (NEW SHOT, after the chase): silent extreme close up of Brent in despair, eyes full of tears: 6dbeca01-3097-4cad-8481-7f6348dd8207
+- 14 (redo): Brent in the white blazer, jaw drops, "...Luke?": 59b1bf4b-0da6-4c06-9f0f-eebd14fcec71
+- 16 (redo): Marco amazed, Brent in the white blazer slumped behind him: 6886fa37-2195-4679-a5ea-e9bbe0a5f971
+- Shot 15 is kept: only a bare hand enters from the left, so his outfit doesn't show.
+- Pictures this round: 6 (about 12 credits). Cinematic rules: `.claude/skills/ai-skit-studio/references/cinematic-look.md`
