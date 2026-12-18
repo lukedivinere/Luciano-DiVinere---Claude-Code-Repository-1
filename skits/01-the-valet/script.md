@@ -86,3 +86,6 @@ Test clip quote: 5 clips at 5 s (shots 1, 6, 12, 15, 17) x 15 credits, plus 7 cl
 ## Test clips, round 1 (480p, seedance_2_5)
 1 ecf1cc4e-175b-4efd-971c-0221258e72ba | 2 e012f32f-fea8-45c6-84ea-92ac2126342c | 3 12a4353f-09d2-453f-81d0-98c552903fe5 | 4 70cae113-c948-4f45-a610-dd1e9ca12107 | 5 f0d3db64-6e00-480a-a911-6d729605bd03 | 6 2a808f8b-20b1-4f3e-b3b3-19ad033db5a8 | 12 7788868f-b15a-4cdd-8e4e-948a6c33fb62 | 13 7de2f2ca-87db-4a90-8a7c-eea5223c870c | 14 4f0b068d-70ee-400c-bd50-fc18df574251 | 15 6f6e7c31-e6b9-4930-9762-b461b646d619 | 16 5e34206b-898f-43c0-8ff3-8059f3fa44e5 | 17 d3fffe68-5627-45f7-b0d3-466694fc8f98
 Luke voice ref: e081ed15-4535-47b5-bddd-32e83dd49f64. Silent shots 4, 5, 6 and 13 have generate_audio off; add their sound effects in the edit.
+Round 1 result: shot 3 was blocked by the audio filter (not charged) and retried as 43cfd8a9-bda3-4acc-807f-914e0b0db44f, which passed. All 12 clips now pass the transcript check.
+Line timings (s): 1 "Park it, kid" at 3.7 (trim the start in the edit) | 2 at 1.2 | 3 "Bet" at 2.9 | 12 at 2.2 and 3.8 | 14 "Luke?" at 2.6 | 15 at 1.9 | 16 at 0.7 | 17 at 1.7.
+Spent on clips: 159. Balance: 528.68.
