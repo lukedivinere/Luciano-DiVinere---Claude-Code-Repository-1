@@ -97,3 +97,5 @@ Spent on clips: 159. Balance: 528.68.
 - 16 (redo): Marco amazed, Brent in the white blazer slumped behind him: 6886fa37-2195-4679-a5ea-e9bbe0a5f971
 - Shot 15 is kept: only a bare hand enters from the left, so his outfit doesn't show.
 - Pictures this round: 6 (about 12 credits). Cinematic rules: `.claude/skills/ai-skit-studio/references/cinematic-look.md`
+- Brent voice ref (made from shots 2 and 1, 3.8 s): media 4f3254a0-361f-41c6-a61a-b2e3922a889e
+- Revision 1 clips: 1 19e58d12-ff24-4231-bf6b-7cbf070830a4 | 12 c7ca20d8-db1c-4f63-a19d-9b26cda460f1 | 12b 1e0d47ad-6ee7-4b21-87e8-4ce7194b3e4a | 14 f88bc81b-9120-4484-a7b1-e270c482d439 | 16 3074628f-9c2f-4725-9b4d-54d663809d50
