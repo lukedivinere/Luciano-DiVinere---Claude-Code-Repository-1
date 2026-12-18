@@ -104,3 +104,8 @@ Spent on clips: 159. Balance: 528.68.
 
 ## CURRENT CLIP LIST (story order)
 1 19e58d12-ff24-4231-bf6b-7cbf070830a4 | 2 e012f32f-fea8-45c6-84ea-92ac2126342c | 3 43cfd8a9-bda3-4acc-807f-914e0b0db44f | 4 70cae113-c948-4f45-a610-dd1e9ca12107 | 5 f0d3db64-6e00-480a-a911-6d729605bd03 | 6 2a808f8b-20b1-4f3e-b3b3-19ad033db5a8 | [filmed part] | card | 12 c7ca20d8-db1c-4f63-a19d-9b26cda460f1 | 12b 1e0d47ad-6ee7-4b21-87e8-4ce7194b3e4a | 13 7de2f2ca-87db-4a90-8a7c-eea5223c870c | 14 f88bc81b-9120-4484-a7b1-e270c482d439 | 15 6f6e7c31-e6b9-4930-9762-b461b646d619 | 16 3074628f-9c2f-4725-9b4d-54d663809d50 | 17 d3fffe68-5627-45f7-b0d3-466694fc8f98
+
+## Note: 2K upscale submitted by mistake
+All 13 clips were sent to the ByteDance 2K upscale before the creator's "stay at 480p until I approve for 4K" message arrived. Media generations can't be canceled. Cost: 23.06 credits. Balance: 427.62.
+Upscale jobs (not needed for the 480p edit): 4407706a-f2cd-49a1-ba8f-0c2e3dca75d6, fdf6a563-cf44-484a-b99b-559a9a661715, 1e6171c8-55f3-46ea-bced-77f08b7b1b47, 9dddf683-fa2d-4e95-b2aa-c0d7de645e53, 7e216472-9481-4824-8c19-5ff04292381d, 5992fd59-acad-4d87-bf44-a33c3603cd0a, 1dcf562b-d48e-44a7-95f7-487af510ce67, d5070a71-b308-4a4b-914d-d5077516e51a, e7d0c82b-a824-4783-a8ca-9b10def4488a, a6b3161e-be40-4d62-ac70-4bc035aa3f00, f774d808-a871-46aa-8cb8-a6d918186e37, 81fabf81-b12d-4c34-a588-20383ae4ca81, a53ded95-6c82-4e17-aa8a-9c9679fd3d86 (in story order 1, 2, 3, 4, 5, 6, 12, 12b, 13, 14, 15, 16, 17)
+RULE: the edit is built from the 480p clips. Upscale only after the creator approves the final cut.

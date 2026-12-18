@@ -5,6 +5,8 @@ This brief OVERRIDES SKILL.md wherever they differ. Read it before every run.
 ## This creator
 - **Geotag: Los Angeles or New York City.** Ask which one per skit (offer just these two); build every set in that city.
 
+- **Resolution: keep EVERYTHING at 480p** (clips, the edit, previews) until the creator approves the final cut. Only then make the sharp version (the creator calls it "4K"). Never upscale individual clips after the test-clip approval; this overrides SKILL.md Step 7.5.
+
 ## Pay rules (every video, or it may not be paid)
 1. **Geotag city:** the skit is set in the creator's geotag city: homes, streets and views match it.
 2. **Likeness:** the creator is the only real person. No celebrities, influencers, or anyone else's face, voice or name.
