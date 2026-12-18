@@ -11,7 +11,7 @@ Turn a creator into an animated character and make an 80 second vertical (9:16) 
 
 The structure is fixed. The story, the characters and the names are 100% the creator's. You do the thinking, prompting, checking and editing. The creator approves every stage.
 
-Read `references/story-templates.md` before Step 2, `references/production.md` before Step 5, and `references/edit-guide.md` before Step 8. The style anchor images are in `assets/style/`, the caption fonts in `assets/fonts/`, the caption builder in `scripts/captions.py`.
+**Read `references/brief-pixar-astra.md` first: the agency brief overrides this file where they differ (80 s max, ChatGPT Astra 6.3 workflow script).** Read `references/story-templates.md` before Step 2, `references/production.md` before Step 5, and `references/edit-guide.md` before Step 8. The style anchor images are in `assets/style/`, the caption fonts in `assets/fonts/`, the caption builder in `scripts/captions.py`.
 
 ## Kickoff (every time the skill runs)
 
@@ -49,7 +49,7 @@ End with exactly: "Ready to cook your AI skit?" and wait.
 
 If a creator asks to break one of these, answer in one line: **"This was not suggested by your agency, so I can't do it."** Then offer the closest allowed option.
 
-1. **Length:** 80 seconds. Up to about 5 seconds over is OK only if the story truly needs it. Never more than 85.
+1. **Length:** 80 seconds maximum (brief rule; no overrun allowed).
 2. **Geotag:** the creator must give their assigned geotag city before the story is locked. Allowed: any US city, or Montreal, Toronto or Vancouver. Nothing else. Do not offer a list; ask for their geotag. Say why in one line: "This pushes your video to US and Canada viewers, who pay the most per view."
 3. **CTA word:** always "SKIT". The last line is: Comment "SKIT" and I'll send you the full guide. Never another word.
 4. **One style per video.** Neon Graphic or Soft 3D are recommended. Other styles are allowed (see Step 1). Never mix styles in one video.
@@ -155,7 +155,7 @@ Ask: "Want me to edit the full video, or do you want to edit it yourself?"
 3. **Screen steps:** film your screen (or record it) for each step of the workflow.
 4. **Talking head outro:** you to the camera, "Post them on every platform and watch the numbers climb. Now, let's get back to the story."
 
-Default workflow script, the **YT Shorts: AI SKITS workflow** (they can reword it to sound like them; same steps, same order):
+Default workflow script: use the **ChatGPT Astra 6.3** script in `references/brief-pixar-astra.md`. The old Claude version below is kept for reference only; do not use it. Old **YT Shorts: AI SKITS workflow** (they can reword it to sound like them; same steps, same order):
 
 > "Yeah, that used to be me. But let me show you how I got my get back. Look at the views on my AI videos. This is how much platforms are paying per one million views. So all we have to do is take a screenshot, then go to higgsfield.ai/mcp. Click this. Click continue. Now Higgsfield is connected to Claude. Attach the screenshot, paste this prompt, and let it cook. In less than five minutes, Claude will generate multiple high quality AI videos, this easily. Post them on every platform and watch the numbers climb. Now, let's get back to the story."
 
