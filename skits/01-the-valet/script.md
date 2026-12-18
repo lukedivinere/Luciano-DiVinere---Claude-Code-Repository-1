@@ -55,3 +55,11 @@
 - **Character, cast, style tests and 12 shot pictures:** quoted before running.
 - **Test clips:** 12 clips of about 4 to 6 s each, roughly 60 s at about 3 credits a second, so about 180 credits plus any redos.
 - **2K upscale of the approved clips:** about 1 credit a second, so about 60 credits.
+
+## Locked reference pack (approved picture job ids)
+- Luke, before (valet): 124d7da1-bcb9-4ba5-a7cd-531b1b0e5cfb
+- Luke, glow up (edit of the same picture): 9d26ae13-e038-4655-8bb2-378932bcc87b
+- Brent: debff316-f9cf-4a03-aa08-37ed3b870426
+- Marco: 5c42eba3-0685-4b9e-9337-913e146cfad1
+- Tow driver: 55e5366e-2fe5-4f7b-9927-eecf804b762a
+- Credits so far: 12 (2 style tests and 4 cast pictures)
