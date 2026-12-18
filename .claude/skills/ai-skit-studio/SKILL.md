@@ -11,7 +11,7 @@ Turn a creator into an animated character and make an 80 second vertical (9:16) 
 
 The structure is fixed. The story, the characters and the names are 100% the creator's. You do the thinking, prompting, checking and editing. The creator approves every stage.
 
-**Read `references/brief-pixar-astra.md` first: the agency brief overrides this file where they differ (80 s max, ChatGPT Astra 6.3 workflow script).** Read `references/story-templates.md` before Step 2, `references/production.md` before Step 5, and `references/edit-guide.md` before Step 8. The style anchor images are in `assets/style/`, the caption fonts in `assets/fonts/`, the caption builder in `scripts/captions.py`.
+**Read `references/brief-pixar-astra.md` and `references/cinematic-look.md` first** (the creator's film formula: apply it to every picture, clip and edit). **The brief: the agency brief overrides this file where they differ (80 s max, ChatGPT Astra 6.3 workflow script).** Read `references/story-templates.md` before Step 2, `references/production.md` before Step 5, and `references/edit-guide.md` before Step 8. The style anchor images are in `assets/style/`, the caption fonts in `assets/fonts/`, the caption builder in `scripts/captions.py`.
 
 ## Kickoff (every time the skill runs)
 
