@@ -4,7 +4,7 @@
 - **Geotag:** Los Angeles
 - **Time card:** 2 YEARS LATER
 - **Target length:** about 74 s (80 s max)
-- **Status:** script draft. Nothing generated, no credits spent.
+- **Status:** script APPROVED. Character style test 1 (4 credits, nano_banana_pro, ref luke_sheet 7f5bbf8f-2f58-4524-942d-ba5465f33ac0): jobs 124d7da1-bcb9-4ba5-a7cd-531b1b0e5cfb (done) and b2063993-ddd6-4f0e-9230-0254966cfcb4. Desk: no desk photo; build a generic LA apartment desk, then match it to a frame of the creator's filmed timelapse if needed.
 
 ## Cast (all original)
 | Who | Look | Notes |
